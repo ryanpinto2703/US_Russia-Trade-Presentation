@@ -530,100 +530,24 @@
   .refs li { font-size: 0.62em; color: var(--muted) !important; margin-bottom: 0.26em; }
 
 
-/* Viewport-aware sizing keeps the full slide readable on hosted pages. */
-@media (max-width: 1200px) {
-  .reveal {
-    font-size: clamp(16px, 1.8vw, 21px);
-  }
-
+/* Viewport-aware sizing for smaller screens. */
+@media (max-width: 900px) {
+  .reveal { font-size: clamp(16px, 1.8vw, 21px); }
   .reveal h1 { font-size: 2.5em; }
-  .reveal h2 { font-size: 2.35em; }
-
-  .reveal .slides section {
-    justify-content: flex-start;
-    padding: 2.5dvh 5vw 3dvh 5vw !important;
-  }
-
-  .slide-body {
-    flex: 0 0 auto;
-    justify-content: flex-start;
-    min-height: max-content;
-  }
-
-  .cols {
-    flex-direction: column;
-    gap: 0.7em;
-  }
-
-  .chartbox { height: 36dvh; min-height: 240px; }
-  .chartbox.small { height: 250px; min-height: 230px; }
+  .reveal h2 { font-size: 1.9em; }
+  .reveal .slides section { padding: 2.5dvh 5vw 3dvh 5vw !important; }
+  .cols { flex-direction: column; gap: 0.7em; }
+  .chartbox { height: 30dvh; }
+  .chartbox.small { height: 27dvh; }
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .phase-bar { gap: 0.35em; }
 }
 
-@media (max-height: 700px) and (min-width: 1201px) {
+@media (max-height: 700px) and (min-width: 901px) {
   .reveal { font-size: clamp(16px, 2.25vh, 21px); }
   .reveal h1 { font-size: 2.8em; }
   .reveal h2 { font-size: 2.1em; }
   .reveal .slides section { padding-top: 2.2dvh !important; padding-bottom: 2.8dvh !important; }
   .chartbox { height: 32dvh; }
   .chartbox.small { height: 27dvh; }
-}
-
-/* Phone layout: let slides grow vertically and scroll within each slide. */
-@media (max-width: 600px) {
-  html, body { overflow: hidden; }
-
-  .reveal {
-    font-size: clamp(16px, 4vw, 19px);
-  }
-
-  .reveal h1 { font-size: 2.25em; line-height: 1.04; }
-  .reveal h2 { font-size: 1.75em; line-height: 1.12; }
-
-  .reveal .slides section {
-    justify-content: flex-start;
-    padding: max(14px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom)) !important;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior-y: contain;
-    touch-action: pan-y;
-  }
-
-  .slide-body {
-    flex: 0 0 auto;
-    justify-content: flex-start;
-    min-height: max-content;
-  }
-
-  .cols {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.7em;
-  }
-  .cols > * { flex: 0 0 auto; width: 100%; }
-
-  .title-stage {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.8em;
-  }
-  .title-stage > div:first-of-type { max-width: 100% !important; }
-  .bottle-showcase { align-self: center; transform: scale(0.82); transform-origin: top center; margin-bottom: -1.5em; }
-  .pepsi-bg-watermark { width: 15em; height: 15em; right: -2em; }
-
-  .btn { font-size: 0.78em; min-height: 44px; padding: 0.55em 0.8em; }
-  .btns { gap: 0.4em; }
-  input[type="range"].styled-slider { height: 12px; }
-  input[type="range"].styled-slider::-webkit-slider-thumb { width: 28px; height: 28px; }
-  input[type="range"].styled-slider::-moz-range-thumb { width: 28px; height: 28px; }
-
-  .chartbox { height: 250px; }
-  .chartbox.small { height: 230px; }
-  .scrubber-top { flex-direction: column; align-items: flex-start; gap: 0.25em; }
-  .year-ticks { flex-wrap: wrap; justify-content: flex-start; gap: 0.35em 0.8em; font-size: 0.68em; }
-
-  .phase-bar { grid-template-columns: 1fr; gap: 0.45em; }
-  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .refs li { font-size: 0.72em; }
-  .foot { font-size: 0.68em !important; }
 }
