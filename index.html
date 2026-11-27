@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading With the Rival · US–Russia Trade</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="mode-coldwar">
+
+<!-- SLIDE-REACTIVE ATMOSPHERIC BACKDROP + US/RUSSIA LANDMARKS -->
+<div class="backdrop">
+  <div class="bg-layer bg-coldwar active" id="bgColdWar"></div>
+  <div class="bg-layer bg-trade" id="bgTrade"></div>
+  <div class="bg-layer bg-rupture" id="bgRupture"></div>
+  <div class="bg-layer bg-synthesis" id="bgSynthesis"></div>
+
+  <svg class="landmarks-svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
+    <defs>
+      <linearGradient id="skylineFade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1E293B" stop-opacity="0.78"/>
+        <stop offset="100%" stop-color="#080C12" stop-opacity="0.98"/>
+      </linearGradient>
+      <linearGradient id="bridgeGold" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#5B9BD5" stop-opacity="0.65"/>
+        <stop offset="50%" stop-color="#E5A93C" stop-opacity="0.85"/>
+        <stop offset="100%" stop-color="#E05A47" stop-opacity="0.65"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Direct US–Russia Trade Arc -->
+    <path d="M 335,235 Q 720,45 1115,215" fill="none" stroke="url(#bridgeGold)" stroke-width="2" class="trade-arc"/>
+    <!-- Third-Country Rerouting Arcs -->
+    <path d="M 1115,215 Q 920,350 740,385" fill="none" stroke="#E5A93C" stroke-width="1.6" class="reroute-arc"/>
+    <path d="M 740,385 Q 530,350 335,235" fill="none" stroke="#6BBF8A" stroke-width="1.6" class="reroute-arc"/>
+
+    <!-- Terminal Beacons -->
+    <circle cx="335" cy="215" r="5" fill="#5B9BD5" class="city-beacon"/>
+    <circle cx="1032" cy="145" r="5" fill="#E05A47" class="city-beacon"/>
+
+    <!-- LEFT SKYLINE: UNITED STATES -->
+    <g fill="url(#skylineFade)" stroke="rgba(91, 155, 213, 0.25)" stroke-width="1">
+      <rect x="35" y="250" width="38" height="170"/>
+      <rect x="82" y="215" width="44" height="205"/>
+      <rect x="136" y="185" width="42" height="235"/>
+      <polygon points="145,185 157,135 169,185"/>
+      <line x1="157" y1="135" x2="157" y2="108" stroke="rgba(91, 155, 213, 0.4)" stroke-width="1.5"/>
+      <polygon points="205,420 212,175 218,162 224,175 231,420"/>
+      <rect x="255" y="315" width="160" height="105"/>
+      <rect x="295" y="285" width="80" height="30"/>
+      <path d="M 303,285 C 303,242 367,242 367,285 Z"/>
+      <rect x="328" y="232" width="14" height="12"/>
+      <line x1="335" y1="232" x2="335" y2="218" stroke="rgba(91, 155, 213, 0.45)" stroke-width="1.5"/>
+    </g>
+
+    <!-- RIGHT SKYLINE: RUSSIA -->
+    <g fill="url(#skylineFade)" stroke="rgba(224, 90, 71, 0.26)" stroke-width="1">
+      <rect x="1010" y="235" width="44" height="185"/>
+      <polygon points="1014,235 1032,165 1050,235"/>
+      <circle cx="1032" cy="258" r="9" fill="none" stroke="rgba(229, 169, 60, 0.45)" stroke-width="1.2"/>
+      <line x1="1032" y1="165" x2="1032" y2="148" stroke="rgba(224, 90, 71, 0.5)" stroke-width="1.5"/>
+      <rect x="1075" y="305" width="135" height="115"/>
+      <rect x="1088" y="268" width="22" height="37"/>
+      <path d="M 1084,268 C 1084,248 1099,240 1099,228 C 1099,240 1114,248 1114,268 Z"/>
+      <rect x="1126" y="245" width="32" height="60"/>
+      <polygon points="1124,245 1142,175 1160,245"/>
+      <circle cx="1142" cy="170" r="5"/>
+      <rect x="1174" y="262" width="24" height="43"/>
+      <path d="M 1170,262 C 1170,240 1186,232 1186,218 C 1186,232 1202,240 1202,262 Z"/>
+      <rect x="1235" y="210" width="36" height="210"/>
+      <rect x="1280" y="175" width="42" height="245"/>
+      <rect x="1332" y="235" width="38" height="185"/>
+    </g>
+
+    <line x1="0" y1="419" x2="1440" y2="419" stroke="rgba(243,239,234,0.16)" stroke-width="1"/>
+  </svg>
+</div>
+
+<div class="reveal">
+<div class="slides">
+
+  <!-- 1 · TITLE -->
+  <section data-bg="coldwar">
+    <div class="slide-body">
+      <div class="title-stage">
+        <svg class="pepsi-bg-watermark" viewBox="0 0 200 200">
+          <defs>
+            <clipPath id="wmClip"><circle cx="100" cy="100" r="88"/></clipPath>
+          </defs>
+          <circle cx="100" cy="100" r="94" fill="none" stroke="#F3EFEA" stroke-width="3"/>
+          <g clip-path="url(#wmClip)">
+            <path d="M 0,0 L 200,0 L 200,92 C 145,58 70,124 0,86 Z" fill="#E05A47"/>
+            <path d="M 0,86 C 70,124 145,58 200,92 L 200,118 C 142,84 68,148 0,112 Z" fill="#F3EFEA"/>
+            <path d="M 0,112 C 68,148 142,84 200,118 L 200,200 L 0,200 Z" fill="#5B9BD5"/>
+          </g>
+        </svg>
+
+        <div style="max-width: 73%;">
+          <div class="kicker">International Economics · A Case Study</div>
+          <h1>Trading With the Rival</h1>
+          <p style="margin-top:0.4em; font-size:1.08em;">Why do political rivals keep trading, and what makes them stop?</p>
+          <p class="muted" style="margin-top:1em; font-size:0.88em;">US–Soviet / US–Russia trade, from the 1972 Pepsi–Stolichnaya barter deal to 2025 trade restrictions</p>
+        </div>
+
+        <div class="bottle-showcase bottle-float">
+          <svg width="118" height="240" viewBox="0 0 120 250">
+            <defs>
+              <linearGradient id="glassTint" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.26)"/>
+                <stop offset="35%" stop-color="rgba(91,155,213,0.12)"/>
+                <stop offset="75%" stop-color="rgba(15,23,42,0.35)"/>
+                <stop offset="100%" stop-color="rgba(255,255,255,0.22)"/>
+              </linearGradient>
+              <linearGradient id="colaFill" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#2A120A"/>
+                <stop offset="45%" stop-color="#4A1E10"/>
+                <stop offset="100%" stop-color="#1A0904"/>
+              </linearGradient>
+              <clipPath id="bottleLogoClip"><circle cx="60" cy="152" r="20"/></clipPath>
+            </defs>
+            <rect x="47" y="10" width="26" height="10" rx="2" fill="#E05A47" stroke="#F3EFEA" stroke-width="1"/>
+            <path d="M 49,20 L 71,20 L 74,52 C 76,74 92,92 92,118 L 92,222 C 92,232 84,238 74,238 L 46,238 C 36,238 28,232 28,222 L 28,118 C 28,92 44,74 46,52 Z"
+                  fill="url(#glassTint)" stroke="rgba(243,239,234,0.55)" stroke-width="2"/>
+            <path d="M 47,68 L 73,68 C 77,84 88,98 88,120 L 88,220 C 88,228 82,233 74,233 L 46,233 C 38,233 32,228 32,220 L 32,120 C 32,98 43,84 47,68 Z"
+                  fill="url(#colaFill)"/>
+            <path d="M 32,115 Q 60,125 88,115" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+            <path d="M 32,192 Q 60,202 88,192" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+            <circle cx="60" cy="152" r="21.5" fill="#F3EFEA"/>
+            <g clip-path="url(#bottleLogoClip)">
+              <path d="M 38,130 L 82,130 L 82,150 C 70,142 52,158 38,148 Z" fill="#E05A47"/>
+              <path d="M 38,148 C 52,158 70,142 82,150 L 82,156 C 69,148 51,164 38,154 Z" fill="#F3EFEA"/>
+              <path d="M 38,154 C 51,164 69,148 82,156 L 82,175 L 38,175 Z" fill="#2563EB"/>
+            </g>
+            <path d="M 37,98 L 37,218" stroke="rgba(255,255,255,0.35)" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <div class="bottle-caption">USSR · 1972 Barter</div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      Open with the central question on screen. Point to the Pepsi bottle: Pepsi-Cola was the first Western consumer product made and sold in the Soviet Union, beginning in 1974 under a barter agreement reached earlier.
+    </aside>
+  </section>
+
+  <!-- 2 · HOOK -->
+  <section data-bg="coldwar">
+    <div class="slide-body">
+      <div class="kicker">1972 · The hook</div>
+      <h2>Enemies, but customers</h2>
+      <div class="cols" style="align-items:center;">
+        <div style="flex:1.25;">
+          <div class="barter-row">
+            <div class="barter-item">
+              <svg width="46" height="90" viewBox="0 0 120 250">
+                <rect x="47" y="10" width="26" height="10" rx="2" fill="#E05A47"/>
+                <path d="M 49,20 L 71,20 L 74,52 C 76,74 92,92 92,118 L 92,222 C 92,232 84,238 74,238 L 46,238 C 36,238 28,232 28,222 L 28,118 C 28,92 44,74 46,52 Z" fill="#3B180C" stroke="#F3EFEA" stroke-width="3"/>
+                <circle cx="60" cy="152" r="20" fill="#F3EFEA"/>
+                <path d="M 40,152 A 20,20 0 0,1 80,150 C 68,142 52,158 40,152 Z" fill="#E05A47"/>
+                <path d="M 40,156 C 52,162 68,146 80,155 A 20,20 0 0,1 40,156 Z" fill="#2563EB"/>
+              </svg>
+              <div class="b-name">Pepsi Concentrate</div>
+              <div class="b-sub">Shipped to USSR</div>
+            </div>
+            <div class="barter-mid">
+              <div>⇄ Countertrade ⇄</div>
+              <div style="font-family:'DM Sans',sans-serif; font-style:normal; font-size:0.64em; color:var(--muted);">Ruble not freely convertible</div>
+            </div>
+            <div class="barter-item">
+              <svg width="46" height="90" viewBox="0 0 120 250">
+                <rect x="48" y="12" width="24" height="16" rx="2" fill="#E5A93C"/>
+                <path d="M 50,28 L 70,28 L 72,66 L 88,92 L 88,226 C 88,233 82,238 75,238 L 45,238 C 38,238 32,233 32,226 L 32,92 L 48,66 Z" fill="rgba(243,239,234,0.16)" stroke="#F3EFEA" stroke-width="3"/>
+                <rect x="36" y="125" width="48" height="54" rx="3" fill="#E05A47"/>
+                <line x1="42" y1="145" x2="78" y2="145" stroke="#F3EFEA" stroke-width="2"/>
+                <line x1="42" y1="158" x2="78" y2="158" stroke="#E5A93C" stroke-width="2"/>
+              </svg>
+              <div class="b-name">Stolichnaya Vodka</div>
+              <div class="b-sub">Sold in the US</div>
+            </div>
+          </div>
+          <p>During the Cold War, PepsiCo struck a deal with the Soviet Union. Because the ruble was not freely convertible, the arrangement used countertrade: <b>Pepsi-Cola concentrate for Stolichnaya vodka</b>, which PepsiCo distributed in the United States.</p>
+        </div>
+        <div class="flow" style="flex:0.95;">
+          <div class="step fragment"><p><b>The ruble was not freely convertible.</b></p></div>
+          <div class="step fragment"><p><b>Barter:</b> cola concentrate for vodka.</p></div>
+          <div class="step fragment"><p><b>1989 sequel:</b> a separate joint venture briefly acquired 17 decommissioned submarines and three warships, then transferred them for scrap.</p></div>
+        </div>
+      </div>
+      <div class="pull fragment">The “sixth-largest navy” is a popular exaggeration: these were decommissioned vessels, not an operational navy. A historian’s count puts 17 subs around a tie for seventh among attack-submarine fleets.</div>
+    </div>
+    <div class="foot">Sources: <a href="https://www.history.com/articles/pepsi-navy-soviet-submarines" target="_blank" rel="noopener">HISTORY, Pepsi’s Cold War trade</a>; <a href="https://foreignpolicy.com/2021/11/27/pepsi-navy-soviet-ussr/" target="_blank" rel="noopener">Paul Musgrave, Foreign Policy (2021)</a>.</div>
+    <aside class="notes">About one minute. Keep the transactions distinct: the 1972 syrup-for-vodka agreement opened Pepsi’s Soviet market; the 1989 vessel transaction was a separate joint venture. The “sixth-largest navy” line is a popular myth: the vessels were decommissioned and not operational.</aside>
+  </section>
+
+  <!-- 3 · TIMELINE -->
+  <section data-bg="trade">
+    <div class="slide-body">
+      <div class="kicker">A brief history · click a moment</div>
+      <h2>Key moments that changed the trade</h2>
+      <div class="btns" id="tlBtns"></div>
+      <div class="card detail" id="tlDetail"></div>
+    </div>
+    <div class="foot">Terminology: the 1972 deal was with the Soviet Union. Modern Russia emerged in 1991. Use "US–Soviet" for earlier events and "US–Russia" for later ones.</div>
+    <aside class="notes">About 90 seconds. Click through the key moments, emphasizing how the relationship moved from commercial opening to sanctions and restrictions.</aside>
+  </section>
+
+  <!-- 4 · ECONOMICS -->
+  <section data-bg="trade">
+    <div class="slide-body">
+      <div class="kicker">The economics · the incentive</div>
+      <h2>Politics says compete. Economics asks what can be exchanged.</h2>
+      <div class="cols">
+        <div class="card teal fragment"><h4>Gains from trade</h4><p>Both sides can benefit when they exchange goods they produce relatively efficiently.</p></div>
+        <div class="card amber fragment"><h4>Comparative advantage</h4><p>It explains the overall pattern of exchange, not every individual flow.</p></div>
+        <div class="card coral fragment"><h4>Adjustment costs</h4><p>Replacing a restricted supplier or market takes time, money, and new contracts.</p></div>
+      </div>
+      <div class="pull fragment">Lower cost and strategic dependence pull in opposite directions. The rest of the talk follows that tension.</div>
+    </div>
+    <aside class="notes">About 90 seconds. Introduce the three ideas as the lens for the rest of the talk.</aside>
+  </section>
+
+  <!-- 5 · TRADE EVOLUTION SCRUBBER + CHART -->
+  <section data-bg="trade">
+    <div class="slide-body">
+      <div class="kicker">The evidence · evolution of trade (1972–2025)</div>
+      <h2>Goods trade fell about 88%, then rose from a low base</h2>
+      <div class="cols" style="align-items:stretch;">
+        <div style="flex:2.4;">
+          <div class="btns">
+            <button class="btn on" data-series="imp">US imports from Russia</button>
+            <button class="btn" data-series="exp">US exports to Russia</button>
+            <button class="btn" data-series="tot">Total</button>
+          </div>
+          <div class="chartbox"><canvas id="tradeChart"></canvas></div>
+
+          <div class="scrubber-panel">
+            <div class="scrubber-top">
+              <span class="scrubber-year" id="evoYear">2025</span>
+              <span class="scrubber-note" id="evoNote">Total goods trade at $4.36B (~88% below 2021), up 23.3% from 2024, a partial rise from a low base.</span>
+            </div>
+            <input type="range" class="styled-slider" id="evoSlider" min="0" max="6" step="1" value="6">
+            <div class="year-ticks">
+              <span>1972</span><span>1991</span><span>2012</span><span>2021</span><span>2022</span><span>2024</span><span>2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+          <div class="stat"><div class="lbl" id="statTotalLabel">2025 total goods trade</div><div class="val" id="statTotalValue">$4.36B</div><div class="note" id="statTotalNote">Selected year</div></div>
+          <div class="stat"><div class="lbl" id="statBaseLabel">Change vs 2021</div><div class="val" id="statBaseValue">−87.9%</div><div class="note" id="statBaseNote">2021 baseline: $36.03B</div></div>
+          <div class="stat"><div class="lbl" id="statPriorLabel">Change vs 2024</div><div class="val" id="statPriorValue">+23.3%</div><div class="note" id="statPriorNote">2024 total: $3.54B</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">Source: <a href="https://www.census.gov/foreign-trade/balance/c4621.html" target="_blank" rel="noopener">U.S. Census Bureau, Trade in Goods with Russia</a>. Values are nominal USD, goods only, not seasonally adjusted; excludes services. USTR reports a separate estimated goods-and-services total of $5.9B for 2025.</div>
+    <aside class="notes">Drag the year scrubber from 1972 through 2025. These are nominal goods values, not inflation-adjusted. The 2022 annual total includes January and February before the full-scale invasion, so it is not a clean estimate of sanctions effects. The 2025 increase is from a low base and does not by itself show a broad recovery or explain why residual trade continued.</aside>
+  </section>
+
+  <!-- 6 · INSTRUMENTS -->
+  <section data-bg="rupture">
+    <div class="slide-body">
+      <div class="kicker">The restrictions</div>
+      <h2>Three instruments, three economic channels</h2>
+      <div class="cols">
+        <div class="card coral fragment">
+          <h4>Export controls · Feb 24, 2022</h4>
+          <p>The Commerce Department’s Bureau of Industry and Security imposed new controls on items including semiconductors, computers, telecommunications equipment, lasers, and sensors. Many required licenses; covered applications were generally subject to a policy of denial, with exceptions.</p>
+          <p style="margin-top:0.55em;color:var(--gold)!important;"><b>Channel:</b> limits what sellers can sell abroad.</p>
+        </div>
+        <div class="card amber fragment">
+          <h4>Energy import ban · Mar 8, 2022</h4>
+          <p>Executive Order 14066 banned imports of Russian crude oil, petroleum products, LNG, coal, and coal products, and barred new US investment in Russia's energy sector.</p>
+          <p style="margin-top:0.55em;color:var(--gold)!important;"><b>Channel:</b> limits what buyers can purchase.</p>
+        </div>
+        <div class="card violet fragment">
+          <h4>Uranium ban · Aug 11, 2024</h4>
+          <p>Public Law 118-62 prohibits specified imports of Russian-origin unirradiated low-enriched and natural uranium, subject to statutory exceptions and conditional waivers. Any waiver must end by January 1, 2028.</p>
+          <p style="margin-top:0.55em;color:var(--gold)!important;"><b>Channel:</b> a ban with a built-in transition.</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot">Sources: <a href="https://www.bis.gov/press-release/commerce-implements-sweeping-restrictions-exports-russia-response-further-invasion-ukraine" target="_blank" rel="noopener">BIS (Feb. 24, 2022)</a>; <a href="https://www.federalregister.gov/documents/2022/03/10/2022-05232/prohibiting-certain-imports-and-new-investments-with-respect-to-continued-russian-federation-efforts" target="_blank" rel="noopener">Executive Order 14066</a>; <a href="https://www.congress.gov/118/plaws/publ62/PLAW-118publ62.pdf" target="_blank" rel="noopener">Public Law 118-62</a>; <a href="https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-uranium-import-ban" target="_blank" rel="noopener">NRC uranium import ban backgrounder</a>.</div>
+    <aside class="notes">About 1.5 minutes. Take each instrument in turn and name the channel it works through.</aside>
+  </section>
+
+  <!-- 7 · SHIPMENT -->
+  <section data-bg="rupture">
+    <div class="slide-body">
+      <div class="kicker">Restrictions through one transaction</div>
+      <h2>When a business deal becomes a security question</h2>
+      <p>Consider a hypothetical semiconductor shipment to Russia after February 24, 2022, when the BIS rule covered semiconductors and related items.</p>
+      <div class="cols" style="margin-top:0.45em; align-items:center;">
+        <div style="flex:1.25;">
+          <div class="card fragment"><span class="tag">1 · Legality</span><p style="color:#fff!important;">Can the seller legally export it?</p></div>
+          <div class="card fragment"><span class="tag">2 · Substitutability</span><p style="color:#fff!important;">Can the buyer find a substitute?</p></div>
+          <div class="card fragment"><span class="tag">3 · Cost &amp; Fit</span><p style="color:#fff!important;">Is the substitute more expensive or less suitable?</p></div>
+          <div class="card fragment"><span class="tag">4 · Lost Margin</span><p style="color:#fff!important;">What does the exporter lose?</p></div>
+        </div>
+        <div class="pull fragment" style="flex:0.85; margin-top:0;border:none; font-size:1.18em;">Each question is a cost. Together they are the adjustment cost of a restriction.</div>
+      </div>
+    </div>
+    <div class="foot">Hypothetical example. Source: <a href="https://www.bis.gov/press-release/commerce-implements-sweeping-restrictions-exports-russia-response-further-invasion-ukraine" target="_blank" rel="noopener">BIS (Feb. 24, 2022)</a>. License requirements depend on the item, destination, end use, and applicable exceptions.</div>
+    <aside class="notes">About 90 seconds. Go through the four questions one at a time.</aside>
+  </section>
+
+  <!-- 8 · URANIUM WAIVER -->
+  <section data-bg="rupture">
+    <div class="slide-body">
+      <div class="kicker">Case study · a ban with a transition</div>
+      <h2>The uranium waiver window</h2>
+      <p class="muted">Move across the timeline to see the statutory ban, conditional waivers, and the waiver deadline. Other statutory exceptions also apply.</p>
+
+      <div class="scrubber-panel" style="margin-top:0.5em;">
+        <div class="scrubber-top">
+          <span class="scrubber-year" id="uDate">Jan 2024</span>
+          <span class="scrubber-note" id="uStatus">Before the ban: Russian LEU imports are still permitted.</span>
+        </div>
+        <input type="range" class="styled-slider" id="uSlider" min="0" max="48" step="1" value="0">
+        <div class="year-ticks">
+          <span>Jan 2024</span><span>Aug 2024 (Ban)</span><span>2025</span><span>2026</span><span>Jan 2028 (Cutoff)</span>
+        </div>
+      </div>
+
+      <div class="phase-bar">
+        <div class="phase-seg active" id="p1">
+          <div class="p-time">Before Aug 11, 2024</div>
+          <div class="p-head">Pre-Ban Imports</div>
+          <div class="p-desc">Covered imports were permitted before the effective date.</div>
+        </div>
+        <div class="phase-seg" id="p2">
+          <div class="p-time">Aug 2024 – Dec 2027</div>
+          <div class="p-head">Conditional Waivers</div>
+          <div class="p-desc">DOE may issue waivers under the statutory conditions.</div>
+        </div>
+        <div class="phase-seg" id="p3">
+          <div class="p-time">From Jan 1, 2028</div>
+          <div class="p-head">Waivers Terminate</div>
+          <div class="p-desc">Statutory waiver authority ends.</div>
+        </div>
+      </div>
+
+      <p class="pull" style="font-size:0.96em; margin-top:0.4em;">Announcing a ban is quick. Replacing supply takes longer.</p>
+    </div>
+    <div class="foot">Sources: <a href="https://www.congress.gov/118/plaws/publ62/PLAW-118publ62.pdf" target="_blank" rel="noopener">Public Law 118-62</a>; <a href="https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-uranium-import-ban" target="_blank" rel="noopener">NRC backgrounder</a>.</div>
+    <aside class="notes">About one minute. Drag across the three phases to highlight why policymakers build transition windows into strategic bans.</aside>
+  </section>
+
+  <!-- 9 · MODEL WITH CLEAR UNITS -->
+  <section data-bg="rupture">
+    <div class="slide-body">
+      <div class="kicker">Interactive model · stylized (Index: 2021 = 100)</div>
+      <h2>How quickly can supply be replaced?</h2>
+      <div class="btns">
+        <button class="btn on" id="preBase">Baseline</button>
+        <button class="btn" id="preFast">Fast replacement</button>
+        <button class="btn" id="preLeak">High leakage + friction</button>
+      </div>
+      <div class="cols" style="align-items:flex-start;">
+        <div style="flex:0.95;">
+          <div class="ctrl"><label>Ban start (year) <b id="vStart">2022</b></label>
+            <input type="range" class="styled-slider" id="sStart" min="2022" max="2026" step="1" value="2022"></div>
+          <div class="ctrl"><label>Share covered by ban <b id="vBan">60%</b></label>
+            <input type="range" class="styled-slider" id="sBan" min="0" max="100" step="5" value="60"></div>
+          <div class="ctrl"><label>Leakage via third countries <b id="vLeak">20%</b></label>
+            <input type="range" class="styled-slider" id="sLeak" min="0" max="60" step="5" value="20"></div>
+          <div class="ctrl"><label>Replacement speed <b id="vSpeed">30% / yr</b></label>
+            <input type="range" class="styled-slider" id="sSpeed" min="5" max="100" step="5" value="30"></div>
+          <div class="ctrl"><label>Payment friction <b id="vFric">0.0 / 1.0</b></label>
+            <input type="range" class="styled-slider" id="sFric" min="0" max="1" step="0.1" value="0"></div>
+          <div class="ctrl"><label>Waiver window (2024–27) <b id="vWaiver">On</b></label>
+            <input type="range" class="styled-slider" id="sWaiver" min="0" max="1" step="1" value="1"></div>
+          <div class="ctrl"><label>Exempted share in window <b id="vExempt">15%</b></label>
+            <input type="range" class="styled-slider" id="sExempt" min="0" max="50" step="5" value="15"></div>
+        </div>
+        <div style="flex:1.7;">
+          <div class="chartbox small"><canvas id="modelChart"></canvas></div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="l">Direct imports, 2030</div>
+              <div class="v" id="mDirect">–</div>
+              <div class="u">% of 2021 vol.</div>
+            </div>
+            <div class="metric">
+              <div class="l">Reaching US, 2030</div>
+              <div class="v" id="mReach">–</div>
+              <div class="u">% of 2021 vol.</div>
+            </div>
+            <div class="metric">
+              <div class="l">Unmet demand, 2030</div>
+              <div class="v" id="mUnmet">–</div>
+              <div class="u">% gap remaining</div>
+            </div>
+            <div class="metric">
+              <div class="l">Avg price index</div>
+              <div class="v" id="mPrice">–</div>
+              <div class="u">2021 price = 100</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">Stylized teaching model, not an estimate or forecast. Volume and price indices use a 2021 = 100 baseline. Census goods data: 2025 direct imports were 12.7% of 2021 value in nominal USD ($3.777B vs. $29.638B); this is a value comparison, not a physical-volume measure. <a href="https://www.census.gov/foreign-trade/balance/c4621.html" target="_blank" rel="noopener">Source: U.S. Census Bureau</a>.</div>
+    <aside class="notes">About two minutes. Show how leakage and payment friction alter replacement speed and domestic price pressure.</aside>
+  </section>
+
+  <!-- 10 · AUDIENCE DILEMMA -->
+  <section data-bg="synthesis">
+    <div class="slide-body">
+      <div class="kicker">Policy trade-off · quick room vote</div>
+      <h2>Where does the balance sit?</h2>
+      <p>Suppose you are advising on a strategic input with few near-term substitutes. Click as hands go up to tally the room:</p>
+      <div class="cols" style="margin-top:0.5em;">
+        <div class="card coral">
+          <h4>A · Immediate cutoff</h4>
+          <p>Maximize security pressure now; accept sharper short-run price spikes and shortages.</p>
+          <button class="btn" style="margin-top:0.65em;" data-vote="0">+1 Vote (<span id="vc0">0</span>)</button>
+          <div class="poll-bar-bg"><div class="poll-bar-fill" id="vb0" style="background:var(--terracotta);"></div></div>
+        </div>
+        <div class="card amber">
+          <h4>B · Phased transition with waivers</h4>
+          <p>Set a firm cutoff date, but allow temporary exemptions while new supply comes online.</p>
+          <button class="btn" style="margin-top:0.65em;" data-vote="1">+1 Vote (<span id="vc1">0</span>)</button>
+          <div class="poll-bar-bg"><div class="poll-bar-fill" id="vb1" style="background:var(--gold);"></div></div>
+        </div>
+        <div class="card teal">
+          <h4>C · Prioritize lowest cost</h4>
+          <p>Keep open supply channels to protect consumer and producer costs; manage risk elsewhere.</p>
+          <button class="btn" style="margin-top:0.65em;" data-vote="2">+1 Vote (<span id="vc2">0</span>)</button>
+          <div class="poll-bar-bg"><div class="poll-bar-fill" id="vb2" style="background:var(--slate-blue);"></div></div>
+        </div>
+      </div>
+      <div class="btns" style="margin-top:0.65em;">
+        <button class="btn" id="resetVotes">Reset tally</button>
+      </div>
+    </div>
+    <aside class="notes">Keep this brisk—about 45–60 seconds.</aside>
+  </section>
+
+  <!-- 11 · CLOSE -->
+  <section data-bg="synthesis">
+    <div class="slide-body">
+      <div class="kicker">Conclusion</div>
+      <h2>Can rivals remain trading partners?</h2>
+      <p>Political rivals still find reasons to exchange. When those reasons conflict with security, three questions decide the outcome:</p>
+      <ul>
+        <li class="fragment">Which gains are sacrificed?</li>
+        <li class="fragment">How quickly can suppliers be replaced?</li>
+        <li class="fragment">Who pays the adjustment costs?</li>
+      </ul>
+      <div class="pull fragment">Trade continues while its gains outweigh its political and security costs—but governments can change that calculation.</div>
+    </div>
+    <aside class="notes">About 45 seconds. Return to the 1972 Pepsi deal and close on the final line.</aside>
+  </section>
+
+  <!-- 12 · REFERENCES -->
+  <section data-bg="synthesis">
+    <div class="slide-body">
+      <div class="kicker">Sources</div>
+      <h2>References</h2>
+      <ul class="refs">
+        <li><a href="https://www.census.gov/foreign-trade/balance/c4621.html" target="_blank" rel="noopener">U.S. Census Bureau, U.S. trade in goods with Russia</a> (annual and monthly nominal goods data).</li>
+        <li><a href="https://ustr.gov/countries-regions/europe-middle-east/russia-and-eurasia/russia" target="_blank" rel="noopener">USTR, Russia country and trade summary</a> (goods and services totals and policy context).</li>
+        <li><a href="https://www.history.com/articles/pepsi-navy-soviet-submarines" target="_blank" rel="noopener">HISTORY, “Pepsi’s Cold War Trade With the USSR” (2025); Paul Musgrave, “Pepsi’s Soviet Submarine Fleet Was the Endpoint of Business Dreams,” Foreign Policy (2021)</a>.</li>
+        <li><a href="https://ustr.gov/about-us/policy-offices/press-office/press-releases/2012/december/amb-kirk-statement-jvpntr" target="_blank" rel="noopener">USTR, December 2012 statement on permanent normal trade relations and applying the WTO agreement to Russia</a>.</li>
+        <li><a href="https://obamawhitehouse.archives.gov/the-press-office/2014/03/06/statement-president-ukraine" target="_blank" rel="noopener">White House, March 6, 2014 statement on Ukraine and sanctions</a>.</li>
+        <li><a href="https://www.bis.gov/press-release/commerce-implements-sweeping-restrictions-exports-russia-response-further-invasion-ukraine" target="_blank" rel="noopener">Bureau of Industry and Security, Feb. 24, 2022 export controls</a>; <a href="https://www.federalregister.gov/documents/2022/03/03/2022-04300/implementation-of-sanctions-against-russia-under-the-export-administration-regulations-ear" target="_blank" rel="noopener">Federal Register rule</a>.</li>
+        <li><a href="https://www.federalregister.gov/documents/2022/03/10/2022-05232/prohibiting-certain-imports-and-new-investments-with-respect-to-continued-russian-federation-efforts" target="_blank" rel="noopener">Executive Order 14066, Russian energy imports and investment</a>.</li>
+        <li><a href="https://www.congress.gov/118/plaws/publ62/PLAW-118publ62.pdf" target="_blank" rel="noopener">Public Law 118-62, Prohibiting Russian Uranium Imports Act</a>; <a href="https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-uranium-import-ban" target="_blank" rel="noopener">NRC backgrounder</a>.</li>
+        <li><a href="https://ustr.gov/about-us/policy-offices/press-office/press-releases/2012/december/amb-kirk-statement-jvpntr" target="_blank" rel="noopener">USTR, 2012 statement on applying WTO agreements to Russia</a>.</li>
+      </ul>
+    </div>
+    <aside class="notes">Keep this slide on screen during questions.</aside>
+  </section>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+<script src="./js/presentation.js"></script>
+</body>
+</html>
