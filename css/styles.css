@@ -531,16 +531,23 @@
 
 
 /* Viewport-aware sizing keeps the full slide readable on hosted pages. */
-@media (max-width: 900px) {
+@media (max-width: 1200px) {
   .reveal {
     font-size: clamp(16px, 1.8vw, 21px);
   }
 
   .reveal h1 { font-size: 2.5em; }
-  .reveal h2 { font-size: 1.9em; }
+  .reveal h2 { font-size: 2.35em; }
 
   .reveal .slides section {
+    justify-content: flex-start;
     padding: 2.5dvh 5vw 3dvh 5vw !important;
+  }
+
+  .slide-body {
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    min-height: max-content;
   }
 
   .cols {
@@ -548,13 +555,13 @@
     gap: 0.7em;
   }
 
-  .chartbox { height: 30dvh; }
-  .chartbox.small { height: 27dvh; }
+  .chartbox { height: 36dvh; min-height: 240px; }
+  .chartbox.small { height: 250px; min-height: 230px; }
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .phase-bar { gap: 0.35em; }
 }
 
-@media (max-height: 700px) and (min-width: 901px) {
+@media (max-height: 700px) and (min-width: 1201px) {
   .reveal { font-size: clamp(16px, 2.25vh, 21px); }
   .reveal h1 { font-size: 2.8em; }
   .reveal h2 { font-size: 2.1em; }
