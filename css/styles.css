@@ -562,3 +562,61 @@
   .chartbox { height: 32dvh; }
   .chartbox.small { height: 27dvh; }
 }
+
+/* Phone layout: let slides grow vertically and scroll within each slide. */
+@media (max-width: 600px) {
+  html, body { overflow: hidden; }
+
+  .reveal {
+    font-size: clamp(16px, 4vw, 19px);
+  }
+
+  .reveal h1 { font-size: 2.25em; line-height: 1.04; }
+  .reveal h2 { font-size: 1.75em; line-height: 1.12; }
+
+  .reveal .slides section {
+    justify-content: flex-start;
+    padding: max(14px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom)) !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+  }
+
+  .slide-body {
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    min-height: max-content;
+  }
+
+  .cols {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.7em;
+  }
+  .cols > * { flex: 0 0 auto; width: 100%; }
+
+  .title-stage {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8em;
+  }
+  .title-stage > div:first-of-type { max-width: 100% !important; }
+  .bottle-showcase { align-self: center; transform: scale(0.82); transform-origin: top center; margin-bottom: -1.5em; }
+  .pepsi-bg-watermark { width: 15em; height: 15em; right: -2em; }
+
+  .btn { font-size: 0.78em; min-height: 44px; padding: 0.55em 0.8em; }
+  .btns { gap: 0.4em; }
+  input[type="range"].styled-slider { height: 12px; }
+  input[type="range"].styled-slider::-webkit-slider-thumb { width: 28px; height: 28px; }
+  input[type="range"].styled-slider::-moz-range-thumb { width: 28px; height: 28px; }
+
+  .chartbox { height: 250px; }
+  .chartbox.small { height: 230px; }
+  .scrubber-top { flex-direction: column; align-items: flex-start; gap: 0.25em; }
+  .year-ticks { flex-wrap: wrap; justify-content: flex-start; gap: 0.35em 0.8em; font-size: 0.68em; }
+
+  .phase-bar { grid-template-columns: 1fr; gap: 0.45em; }
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .refs li { font-size: 0.72em; }
+  .foot { font-size: 0.68em !important; }
+}

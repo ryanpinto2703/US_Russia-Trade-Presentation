@@ -1,7 +1,7 @@
 Chart.defaults.color = "#D4DEE8";
   Chart.defaults.borderColor = "rgba(243,239,234,0.09)";
   Chart.defaults.font.family = "'DM Sans', system-ui, sans-serif";
-  Chart.defaults.font.size = 20;
+  Chart.defaults.font.size = window.matchMedia("(max-width: 600px)").matches ? 14 : 20;
 
   const YEARS = ["2021", "2022", "2023", "2024", "2025"];
   const EXP = [6.388, 1.656, 0.597, 0.528, 0.583];
@@ -380,6 +380,9 @@ Chart.defaults.color = "#D4DEE8";
   Reveal.on("slidechanged", handleSlideChange);
   window.addEventListener("resize", () => {
     Reveal.configure({ width: window.innerWidth, height: window.innerHeight });
+    Chart.defaults.font.size = window.matchMedia("(max-width: 600px)").matches ? 14 : 20;
     tradeChart.resize();
     modelChart.resize();
+    tradeChart.update("none");
+    modelChart.update("none");
   });
