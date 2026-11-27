@@ -157,7 +157,7 @@
     background: transparent;
     font-family: "DM Sans", system-ui, sans-serif;
     color: var(--ink);
-    font-size: clamp(25.67px, calc(1.98vw + 2.67px), 42.67px);
+    font-size: clamp(17px, min(1.3vw, 2.5vh), 27px);
   }
 
   .reveal .slides {
@@ -177,6 +177,7 @@
     flex-direction: column;
     justify-content: space-between;
     text-align: left;
+    overflow-x: hidden;
     overflow-y: auto;
   }
 
@@ -228,14 +229,14 @@
   .reveal h1 {
     font-family: "Playfair Display", Georgia, serif;
     font-weight: 800;
-    font-size: 3.4em;
+    font-size: 3em;
     line-height: 1.02;
     margin: 0 0 0.22em 0;
   }
   .reveal h2 {
     font-family: "Playfair Display", Georgia, serif;
     font-weight: 700;
-    font-size: 3em;
+    font-size: 2.35em;
     line-height: 1.08;
     margin: 0 0 0.35em 0;
   }
@@ -527,3 +528,37 @@
   .poll-bar-fill { height: 100%; width: 0%; transition: width .35s cubic-bezier(0.16, 1, 0.3, 1); }
 
   .refs li { font-size: 0.62em; color: var(--muted) !important; margin-bottom: 0.26em; }
+
+
+/* Viewport-aware sizing keeps the full slide readable on hosted pages. */
+@media (max-width: 900px) {
+  .reveal {
+    font-size: clamp(16px, 1.8vw, 21px);
+  }
+
+  .reveal h1 { font-size: 2.5em; }
+  .reveal h2 { font-size: 1.9em; }
+
+  .reveal .slides section {
+    padding: 2.5dvh 5vw 3dvh 5vw !important;
+  }
+
+  .cols {
+    flex-direction: column;
+    gap: 0.7em;
+  }
+
+  .chartbox { height: 30dvh; }
+  .chartbox.small { height: 27dvh; }
+  .metrics { grid-template-columns: repeat(2, 1fr); }
+  .phase-bar { gap: 0.35em; }
+}
+
+@media (max-height: 700px) and (min-width: 901px) {
+  .reveal { font-size: clamp(16px, 2.25vh, 21px); }
+  .reveal h1 { font-size: 2.8em; }
+  .reveal h2 { font-size: 2.1em; }
+  .reveal .slides section { padding-top: 2.2dvh !important; padding-bottom: 2.8dvh !important; }
+  .chartbox { height: 32dvh; }
+  .chartbox.small { height: 27dvh; }
+}
